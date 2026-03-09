@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday kukura 🎂</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+text-align:center;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+padding:20px;
+}
+
+h1{
+color:#ffffff;
+font-size:40px;
+}
+
+button{
+padding:12px 20px;
+margin:10px;
+font-size:16px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1e4d;
+}
+
+.section{
+display:none;
+margin-top:25px;
+}
+
+img{
+width:200px;
+height:200px;
+margin:10px;
+border-radius:12px;
+}
+
+.message{
+background:white;
+padding:15px;
+border-radius:10px;
+width:70%;
+margin:auto;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday Brother 🎂</h1>
+<p>Welcome to your secret birthday surprise!</p>
+
+<button onclick="showSection('photos')">📸 Photo Memories</button>
+<button onclick="showSection('letters')">💌 Letters</button>
+<button onclick="showSection('secrets')">🔐 Secret Messages</button>
+<button onclick="showSection('final')">🎁 Final Surprise</button>
+
+<br><br>
+
+<button onclick="toggleMusic()">🎵 Play / Pause Birthday Song</button>
+
+<audio id="music">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Photo Section -->
+
+<div id="photos" class="section">
+<h2>Our Memories 📸</h2>
+
+<img src="https://picsum.photos/200?random=1">
+<img src="https://picsum.photos/200?random=2">
+<img src="https://picsum.photos/200?random=3">
+
+<p class="message">
+From childhood fights to funny moments, you will always be my favorite brother ❤️
+</p>
+</div>
+
+<!-- Letters -->
+
+<div id="letters" class="section">
+<h2>Birthday Letters 💌</h2>
+
+<button onclick="showMessage('l1')">Open Letter 1</button>
+<button onclick="showMessage('l2')">Open Letter 2</button>
+<button onclick="showMessage('l3')">Open Letter 3</button>
+
+<p id="l1" class="message" style="display:none;">
+Thank you for always supporting me and protecting me.
+</p>
+
+<p id="l2" class="message" style="display:none;">
+You annoy me sometimes but life would be boring without you 😂
+</p>
+
+<p id="l3" class="message" style="display:none;">
+No matter how old we grow, you will always be my best brother.
+</p>
+
+</div>
+
+<!-- Secret Messages -->
+
+<div id="secrets" class="section">
+<h2>Secret Messages 🔐</h2>
+
+<button onclick="showMessage('s1')">Secret 1</button>
+<button onclick="showMessage('s2')">Secret 2</button>
+<button onclick="showMessage('s3')">Secret 3</button>
+
+<p id="s1" class="message" style="display:none;">
+You are my favorite person to annoy 😜
+</p>
+
+<p id="s2" class="message" style="display:none;">
+I’m lucky to have a brother like you.
+</p>
+
+<p id="s3" class="message" style="display:none;">
+Don’t tell anyone... but you are actually cool 😎
+</p>
+
+</div>
+
+<!-- Final Surprise -->
+
+<div id="final" class="section">
+<h2>🎁 Final Surprise 🎁</h2>
+
+<p class="message">
+Happy Birthday to the best brother ever!  
+Thank you for always being there for me 💖🥰
+</p>
+
+<p class="message">
+Your real gift is having the most amazing sister in the world 😌
+</p>
+
+</div>
+
+<script>
+
+function showSection(id){
+var sections=document.getElementsByClassName("section");
+
+for(var i=0;i<sections.length;i++){
+sections[i].style.display="none";
+}
+
+document.getElementById(id).style.display="block";
+}
+
+function showMessage(id){
+document.getElementById(id).style.display="block";
+}
+
+function toggleMusic(){
+var music=document.getElementById("music");
+
+if(music.paused){
+music.play();
+}
+else{
+music.pause();
+}
+}
+
+</script>
+
+</body>
+</html>
